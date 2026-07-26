@@ -1,0 +1,13 @@
+# MANARA Database
+
+This directory contains the database-related resources for the MANARA platform.
+
+## Responsibilities
+- Database schema
+- Data models
+- Relationships
+- Migrations
+- Seed data
+
+## Status
+Under development.
