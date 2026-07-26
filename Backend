@@ -1,0 +1,13 @@
+# MANARA Backend
+
+This directory contains the backend services of the MANARA platform.
+
+## Responsibilities
+- Business logic
+- Authentication and authorization
+- API development
+- Data processing
+- Communication with the database
+
+## Status
+Under development.
